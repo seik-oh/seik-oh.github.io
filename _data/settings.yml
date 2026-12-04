@@ -10,9 +10,10 @@ meta-image: /assets/images/about/meta-image.png
 copyright: Copyright &copy; 2025 Seik Oh. Based on design by [Themefisher](https://themefisher.com) & Developed by [Getjekyllthemes](https://getjekyllthemes.com)
 
 menu:
-  - { name: About, link: "/about" }
+  # - { name: About, link: "/about" }
   # - { name: Blog, link: "/blog" }
-  - { name: Works, link: "/works" }
+  - { name: Projects, link: "/projects" }
+  - { name: Publications, link: "/publications" }
   - { name: Presentations, link: "/key-presentations" }
   - { name: CV/Resume, link: "/cv" }
   # - { name: Contact, link: "/contact" }
@@ -36,7 +37,7 @@ disqus-identifier: # Add your shortname for Disqus Comment. For example mr-brown
 # Hero Section
 
 hero:
-  hero-title: "Hi!<br>I'm Seik<br>Computer × Learning Scientist & Researcher"
+  hero-title: "Hi!<br>I'm Seik Oh (오세익)<br><br>Are You Feeling Curious?"
   # hero-title: "Hi! I'm Seik <br> HCI & Applied Learning Scientist<br/>× UX Researcher & Engineer"
 
 social:
@@ -137,7 +138,7 @@ experience:
 education-title: Education
 education:
   - {
-      name: "Ph.D. in Computer Science",
+      name: "Ph.D. in Human-Centered Computing",
       date: "Aug 2025 – Present",
       organization: "Georgia Institute of Technology, Atlanta, GA, USA",
     }

@@ -5,7 +5,7 @@ author: Seik Oh
 image: assets/images/about/SeikOh.jpeg
 ---
 
-I'm Seik Oh, a Ph.D. student in Computer Science at Georgia Institute of Technology, advised by Dr. Jessica Roberts. My journey into Human-Computer Interaction began during my undergraduate studies in South Korea, where I first discovered how technology could transform learning experiences.
+I'm Seik Oh, a Ph.D. student in Human-Centered Computing at Georgia Institute of Technology, advised by Dr. Jessica Roberts. My journey into Human-Computer Interaction began during my undergraduate studies in South Korea, where I first discovered how technology could transform learning experiences.
 
 
 #### Current Research Focus
