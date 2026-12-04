@@ -227,7 +227,7 @@ portfolio-label:
 
 portfolio-items:
   - image: "assets/images/portfolio/GearshiftFellowship.png"
-    title: "Gearshift Fellowship - ADHD ResearchPlatform"
+    title: "Gearshift Fellowship - ADHD Research Platform"
     description: "Led UI/UX improvements for users with ADHD through the Gearshift Fellowship. Focused on accessibility-first design principles and cognitive load reduction for mental flexibility and adaptive behavior."
     date: "2024"
     technologies: ["Accessibility", "Computational Psychiatry", "UX Research", "Figma"]
@@ -239,7 +239,7 @@ portfolio-items:
   - image: "assets/images/portfolio/spaceover.png"
     title: "SpaceOver"
     description: "Multisensory iOS app using spatial audio and haptics for Blind and Visually Impaired users to experience astronomy. Promotes inclusive STEM education."
-    date: "2023"
+    date: "2022"
     technologies: ["Swift", "iOS", "Accessibility", "Audio Design"]
     demo-url: "https://drive.google.com/file/d/1uBgmBxEDQRS74Tu2xB3uZ8Qm41UB7-Bk/view"
     code-url: "https://github.com/DeveloperAcademy-POSTECH/MacC-Team-TARS"
@@ -266,11 +266,20 @@ portfolio-items:
     portfolio-type:
       - type: "arvr"
 
+  - image: "assets/images/portfolio/dve-summer-camp.png"
+    title: "DVE Summer Camp"
+    description: "Summer Camp for middle school students on data visualization education for building data visualization literacy."
+    date: "2026"
+    technologies: ["Data Visualization", "Learning Sciences", "UX Research"]
+    portfolio-type:
+      - type: "dataviz"
+      - type: "uxr"
+
   - image: "assets/images/portfolio/atmosphere.png"
     title: "ContAQT"
     description: "Interactive data visualization tool that transforms complex multi-pollutant air quality data into clear, actionable insights for diverse audiences."
     date: "2025"
-    technologies: ["UX Research"]
+    technologies: ["Data Visualization", "Learning Sciences", "UX Research"]
     portfolio-type:
       - type: "uxr"
       - type: "dataviz"
@@ -279,7 +288,7 @@ portfolio-items:
     title: "Gaongil(가온길)"
     description: "A mobile app that provides a clear, centralized view of the status of bills in legislative areas you care about—making legal and policy tracking accessible for all (ranked #13 in App Store News)"
     date: "2023"
-    technologies: ["Swift", "Accesssibility", "UIKit", "CoreData", "Figma"]
+    technologies: ["Swift", "Accessibility", "UIKit", "CoreData", "Figma"]
     code-url: "https://github.com/Gaongil/Gaongil"
     demo-rul: "https://github.com/Gaongil/Gaongil"
     portfolio-type:
